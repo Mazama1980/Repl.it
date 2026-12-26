@@ -43,7 +43,7 @@ DRAGONS = [
             "message": ("wants you to be happy and gives you {gems} gems.")
         },
         {   "mood": "skeptical",
-            "damage": (-50, -5),
+            "damage": (-5, -5),
             "message": ("thinks you smell bad and gives you {health} damage when it sneezes.")
         },
 
@@ -199,7 +199,7 @@ ITEMS = {
     "berries": {
         "key": "berries",
         "name": "Berries",
-        "aliases": ["wild food", "fruit", "berry", "berrie",],
+        "aliases": ["wild food", "fruit", "berry", "berries",],
         "summary": "wild fruit from the woods",
         "description": (
             "Berries that can be picked",
@@ -218,7 +218,7 @@ ITEMS = {
     "mushrooms": {
         "key": "mushrooms",
         "name": "Mushrooms",
-        "aliases": ["toadstools", "fungus", "shrooms", "mushroom",],
+        "aliases": ["toadstools", "fungus", "shrooms", "mushroom","mushrooms",],
         "summary": "various types of edible mushrooms",
         "description": ("Several types of fungus are available growing in the woods."
                         "All mushrooms that you see are edible."
@@ -321,6 +321,7 @@ PLACES = {
             "look = 'l'",
             "go = 'g'",
             "examine = 'x'",
+            "read = 'r'",
             "use these commands often."
         ),
         # "items": ["book", "desk", "stick", "bag"],
@@ -353,7 +354,7 @@ PLACES = {
             "You notice that it's quiet and peaceful." 
         ),
         "persistent_items": ["berries", "mushrooms",],
-        "can": ["pick"]
+        "can": ["pick", "take",]
     },
     "lake": {
         "key": "lake",
